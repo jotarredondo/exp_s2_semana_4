@@ -1,0 +1,162 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="23920CE0-FA40-76E4-3366-7D65D82976F2" name="POSTULANTE">
+<createdBy>jotar</createdBy>
+<createdTime>2025-09-08 21:24:17 UTC</createdTime>
+<ownerDesignName>exp_s2_semana_4</ownerDesignName>
+<engineerTo>
+<item key="D990223A-0A6C-E719-6EE2-8BD77A8AEEE9" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_postulante" id="CD807D79-6BA8-A21D-72D9-89CEFB50193C">
+<createdBy>jotar</createdBy>
+<createdTime>2025-09-09 00:05:53 UTC</createdTime>
+<ownerDesignName>exp_s2_semana_4</ownerDesignName>
+<engineerTo>
+<item key="D990223A-0A6C-E719-6EE2-8BD77A8AEEE9" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>11</dataTypeSize>
+<ownDataTypeParameters>11,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre " id="959CB630-945F-8093-BFEB-51F4CF8929E0">
+<createdBy>jotar</createdBy>
+<createdTime>2025-09-09 00:10:17 UTC</createdTime>
+<ownerDesignName>exp_s2_semana_4</ownerDesignName>
+<engineerTo>
+<item key="D990223A-0A6C-E719-6EE2-8BD77A8AEEE9" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="direccion" id="A3F2411B-B3BC-A002-ACE9-62CE39F5C085">
+<createdBy>jotar</createdBy>
+<createdTime>2025-09-09 00:10:37 UTC</createdTime>
+<ownerDesignName>exp_s2_semana_4</ownerDesignName>
+<engineerTo>
+<item key="D990223A-0A6C-E719-6EE2-8BD77A8AEEE9" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>12,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="genero" id="94782BE9-DA65-89A4-79A5-45A7FF44056F">
+<createdBy>jotar</createdBy>
+<createdTime>2025-09-09 00:10:39 UTC</createdTime>
+<ownerDesignName>exp_s2_semana_4</ownerDesignName>
+<engineerTo>
+<item key="D990223A-0A6C-E719-6EE2-8BD77A8AEEE9" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="email" id="99BBE64E-109D-CDF1-7D89-B2875E6A87D2">
+<createdBy>jotar</createdBy>
+<createdTime>2025-09-09 00:12:08 UTC</createdTime>
+<ownerDesignName>exp_s2_semana_4</ownerDesignName>
+<engineerTo>
+<item key="D990223A-0A6C-E719-6EE2-8BD77A8AEEE9" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="estado_civil" id="C4C22EC1-A1B2-05E8-4946-CB86EB6185D2">
+<createdBy>jotar</createdBy>
+<createdTime>2025-09-09 00:12:38 UTC</createdTime>
+<ownerDesignName>exp_s2_semana_4</ownerDesignName>
+<engineerTo>
+<item key="D990223A-0A6C-E719-6EE2-8BD77A8AEEE9" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>15,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_nacimiento" id="03C61816-50CE-86BE-9454-B5AB0D712863">
+<createdBy>jotar</createdBy>
+<createdTime>2025-09-09 00:13:26 UTC</createdTime>
+<ownerDesignName>exp_s2_semana_4</ownerDesignName>
+<engineerTo>
+<item key="D990223A-0A6C-E719-6EE2-8BD77A8AEEE9" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="web_site" id="A32AE1B1-8021-B194-890D-05B4B65D4A32">
+<createdBy>jotar</createdBy>
+<createdTime>2025-09-09 00:13:46 UTC</createdTime>
+<ownerDesignName>exp_s2_semana_4</ownerDesignName>
+<engineerTo>
+<item key="D990223A-0A6C-E719-6EE2-8BD77A8AEEE9" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="renta_actual" id="07228D26-32BB-D8B5-D377-737B8E7E6873">
+<createdBy>jotar</createdBy>
+<createdTime>2025-09-09 00:22:05 UTC</createdTime>
+<ownerDesignName>exp_s2_semana_4</ownerDesignName>
+<engineerTo>
+<item key="D990223A-0A6C-E719-6EE2-8BD77A8AEEE9" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="profesion" id="F622A888-063C-0C80-70FA-5F3DB19A48D8">
+<createdBy>jotar</createdBy>
+<createdTime>2025-09-09 00:25:45 UTC</createdTime>
+<ownerDesignName>exp_s2_semana_4</ownerDesignName>
+<engineerTo>
+<item key="D990223A-0A6C-E719-6EE2-8BD77A8AEEE9" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>12,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="48B011B1-74CD-450B-1331-1C567D45E877" name="POSTULANTE PK">
+<createdBy>jotar</createdBy>
+<createdTime>2025-09-09 00:06:32 UTC</createdTime>
+<ownerDesignName>exp_s2_semana_4</ownerDesignName>
+<engineerTo>
+<item key="D990223A-0A6C-E719-6EE2-8BD77A8AEEE9" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>CD807D79-6BA8-A21D-72D9-89CEFB50193C</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
